@@ -1,16 +1,33 @@
-## Hi there 👋
+# Selam! Ben Cihan Görkem 👋
 
-<!--
-**CihanGorkem/CihanGorkem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Geleceğin Full-Stack Geliştiricisi & Yapay Zeka Mühendisi Adayı
 
-Here are some ideas to get you started:
+Şu anda yazılım dünyasında geniş bir yelpazede kendimi geliştiriyorum. Hem kullanıcı arayüzleri oluşturmayı hem de verilerin arkasındaki mantığı çözmeyi seviyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Teknik Yetenekler
+
+- **Yapay Zeka & Veri:** Python, MATLAB
+- **Mobil Geliştirme:** Flutter (Dart)
+- **Web Geliştirme (Full-Stack):** PHP, HTML5, CSS3, JavaScript (Learning), jQuery
+- **Masaüstü & Algoritma:** C#
+
+---
+
+## 📊 GitHub İstatistiklerim
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=CihanGorkem&show_icons=true&theme=tokyonight" alt="Cihan's Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CihanGorkem&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+---
+
+## 📫 Bana Ulaşın
+- **LinkedIn:** [https://www.linkedin.com/in/cihangorkemarslan/)
+- **Portfolyo:** Yakında burada!
+
+---
+
+> "Kod yazmak sadece bir iş değil, bir problem çözme sanatıdır."
